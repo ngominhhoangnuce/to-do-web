@@ -1,0 +1,43 @@
+[
+  {
+    "_id": "bc09d4e14ac21df89584af79",
+    "title": "Sửa máy tính",
+    "description": "Hỏng nguồn",
+    "priority": "high",
+    "category": "",
+    "dueDate": "2025-08-04",
+    "tags": [],
+    "user": "2f1d103b00e94529d9d4d2b0",
+    "completed": false,
+    "createdAt": "2025-08-03T11:43:22.519Z",
+    "updatedAt": "2025-08-03T11:43:22.519Z"
+  },
+  {
+    "_id": "1754277150280vof1a71cd",
+    "title": "Làm bản mòng",
+    "description": "website bản mòng",
+    "priority": "urgent",
+    "category": "",
+    "dueDate": "2025-08-05",
+    "tags": [],
+    "user": "1754277099260eywqzrc52",
+    "completed": false,
+    "createdAt": "2025-08-04T03:12:30.280Z",
+    "updatedAt": "2025-08-04T03:12:30.280Z",
+    "completedAt": null
+  },
+  {
+    "_id": "1754277510248uczlbpbsk",
+    "title": "Đi đá bóng",
+    "description": "",
+    "priority": "medium",
+    "category": "",
+    "dueDate": "2025-08-04",
+    "tags": [],
+    "user": "1754277099260eywqzrc52",
+    "completed": false,
+    "createdAt": "2025-08-04T03:18:30.248Z",
+    "updatedAt": "2025-08-04T03:18:30.248Z",
+    "completedAt": null
+  }
+]
